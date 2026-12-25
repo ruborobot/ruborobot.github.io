@@ -1,0 +1,78 @@
+:root {
+  --bg: #ffffff;
+  --text: #1f2529;
+  --muted: #5b666e;
+  --line: #dde2e5;
+  --accent: #17627a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14191c;
+    --text: #e3e7e9;
+    --muted: #9ba7ae;
+    --line: #2d363b;
+    --accent: #7cc4db;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 4.5rem 1.5rem 5rem;
+  background: var(--bg);
+  color: var(--text);
+  font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+h1, h2, h3, p, ul, dl, dd { margin: 0; padding: 0; }
+
+h1 { font-size: clamp(2rem, 6vw, 2.6rem); line-height: 1.15; letter-spacing: -0.02em; text-wrap: balance; }
+h2 { margin-bottom: 1.1rem; padding-bottom: 0.4rem; border-bottom: 1px solid var(--line); font-size: 1.3rem; line-height: 1.3; }
+h3 { font-size: 1.0625rem; line-height: 1.45; }
+
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+.role { margin-top: 0.4rem; color: var(--muted); font-size: 1.25rem; }
+.contact { display: flex; flex-wrap: wrap; gap: 0.35rem 1.4rem; margin-top: 1.2rem; }
+
+section { margin-top: 3rem; }
+article + article { margin-top: 1.75rem; }
+
+.entry-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1.5rem; }
+.dates, .org, .pub-meta { color: var(--muted); }
+.dates { font-variant-numeric: tabular-nums; }
+.org { margin-bottom: 0.4rem; }
+
+ul { padding-left: 1.15rem; }
+li + li { margin-top: 0.3rem; }
+li::marker { color: var(--muted); }
+
+.pubs { padding: 0; list-style: none; }
+.pubs li + li { margin-top: 1.1rem; }
+.pub-title { line-height: 1.45; }
+.pub-meta { font-size: 0.95rem; }
+.pub-meta strong { color: var(--text); font-weight: 600; }
+
+dl { display: grid; gap: 0.5rem; }
+dl div { display: grid; grid-template-columns: 10rem 1fr; gap: 0 1rem; }
+dt { font-weight: 600; }
+
+@media (max-width: 34rem) {
+  body { padding: 2.75rem 1.25rem 3.5rem; }
+  section { margin-top: 2.5rem; }
+  dl div { grid-template-columns: 1fr; }
+}
+
+@media print {
+  :root { --bg: #fff; --text: #000; --muted: #444; --line: #bbb; --accent: #000; }
+  body { max-width: none; padding: 0; font-size: 10.5pt; }
+  section { margin-top: 1.4rem; }
+  article, .pubs li { break-inside: avoid; }
+  h2 { break-after: avoid; }
+}

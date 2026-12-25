@@ -1,62 +1,139 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Rubén Gaspar Marco</title>
-  <style>
-    body {
-      margin: 0;
-      padding: 0;
-      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-      background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
-      color: #f0f0f0;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
-      text-align: center;
-    }
-
-    h1 {
-      font-size: 3rem;
-      margin-bottom: 0.5em;
-    }
-
-    .emoji {
-      font-size: 1.5rem;
-      margin-right: 0.5rem;
-    }
-
-    ul {
-      list-style: none;
-      padding: 0;
-      font-size: 1.2rem;
-      line-height: 2;
-    }
-
-    a {
-      margin-top: 2em;
-      display: inline-block;
-      color: #00d4ff;
-      text-decoration: none;
-      font-weight: bold;
-      border-bottom: 1px solid transparent;
-    }
-
-    a:hover {
-      border-bottom: 1px solid #00d4ff;
-    }
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rubén Gaspar Marco | Machine Learning Engineer</title>
+  <meta name="description" content="Rubén Gaspar Marco is a machine learning engineer in Murcia, Spain, with degrees in Computer Engineering and Mathematics.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://www.ruborobot.com/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.ruborobot.com/">
+  <meta property="og:title" content="Rubén Gaspar Marco">
+  <meta property="og:description" content="Machine learning engineer in Murcia, Spain. Experience, projects and publications.">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hi, I'm Rubén Gaspar Marco</h1>
-  <ul>
-    <li><span class="emoji">🎓</span>Computer Science and Mathematics (AI specialization)</li>
-    <li><span class="emoji">📊</span>Data Science and Machine Learning</li>
-    <li><span class="emoji">🎮</span>Passion for games</li>
-  </ul>
-  <a href="https://github.com/ruborobot" target="_blank">Check out my GitHub</a>
+  <header>
+    <h1>Rubén Gaspar Marco</h1>
+    <p class="role">Machine Learning Engineer</p>
+    <p class="contact">
+      <span>Murcia, Spain</span>
+      <a href="mailto:ruben.gasparm@um.es">ruben.gasparm@um.es</a>
+      <a href="https://github.com/ruborobot">GitHub</a>
+      <a href="https://www.linkedin.com/in/rubengasparm/">LinkedIn</a>
+    </p>
+  </header>
+
+  <main>
+    <section aria-labelledby="about">
+      <h2 id="about">About</h2>
+      <p>I'm a machine learning engineer with degrees in Computer Engineering and Mathematics. I've worked on training, compressing and evaluating models in industry, and before that on applied machine learning research, from image analysis to reinforcement learning. I like understanding how things work under the hood, whether that's a training cluster or a compiler.</p>
+    </section>
+
+    <section aria-labelledby="experience">
+      <h2 id="experience">Experience</h2>
+
+      <article>
+        <div class="entry-head">
+          <h3>Machine Learning Engineer</h3>
+          <p class="dates">Jan 2026 – Jun 2026</p>
+        </div>
+        <p class="org">Multiverse Computing</p>
+        <ul>
+          <li>Worked on compressing large language models (LLMs), from pruning to quantization, to make them faster and lighter to run.</li>
+          <li>Ran post-training pipelines using low-rank adaptation (LoRA) and reinforcement learning.</li>
+          <li>Maintained evaluation workflows covering model capabilities, safety and performance.</li>
+          <li>Ran training and evaluation jobs on NVIDIA graphics processors on the Leonardo supercomputer.</li>
+        </ul>
+      </article>
+
+      <article>
+        <div class="entry-head">
+          <h3>Quality Assurance Automation Engineer</h3>
+          <p class="dates">Dec 2023 – Jan 2026</p>
+        </div>
+        <p class="org">M47Labs</p>
+        <ul>
+          <li>Built automated evaluation workflows in Python for a globally recognized conversational artificial intelligence (AI) platform.</li>
+          <li>Developed LLM-based tools to automate language-related testing work.</li>
+        </ul>
+      </article>
+
+      <article>
+        <div class="entry-head">
+          <h3>Research Assistant, Applied Machine Learning</h3>
+          <p class="dates">Oct 2021 – Sep 2023</p>
+        </div>
+        <p class="org">Universidad de Murcia</p>
+        <ul>
+          <li>Built a fault-tolerant pipeline to collect and process a large-scale dataset of Flickr users and photos.</li>
+          <li>Applied reinforcement learning to cybersecurity training.</li>
+          <li>Co-authored five publications, two of them as first author.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section aria-labelledby="projects">
+      <h2 id="projects">Selected projects</h2>
+      <article>
+        <h3><a href="https://github.com/ruborobot/FlickrFeatureExtraction">FlickrFeatureExtraction</a></h3>
+        <p>A Python system that collects Flickr photos and scores their quality with neural networks, able to resume after failures. The resulting dataset was published in <cite>Data in Brief</cite>.</p>
+      </article>
+      <article>
+        <h3><a href="https://github.com/ruborobot/miniPascal_compiler">MiniPascal Compiler</a></h3>
+        <p>A C++ compiler that translates a subset of Pascal into LLVM intermediate representation, with type checking and function overloading. Built with Emilio Domínguez Sánchez.</p>
+      </article>
+    </section>
+
+    <section aria-labelledby="publications">
+      <h2 id="publications">Publications</h2>
+      <ul class="pubs">
+        <li>
+          <p class="pub-title"><a href="https://doi.org/10.1111/exsy.13526">Identifying Professional Photographers Through Image Quality and Aesthetics in Flickr</a></p>
+          <p class="pub-meta">S. Strukova, <strong>R. Gaspar Marco</strong>, F. Gómez Mármol, J. A. Ruipérez-Valiente. <cite>Expert Systems</cite>, 2024.</p>
+        </li>
+        <li>
+          <p class="pub-title"><a href="https://doi.org/10.1016/j.eswa.2023.122864">A multimodal study of the interplay between stress, executive function, and biometrics in game-based assessment</a></p>
+          <p class="pub-meta">M. Albaladejo-González, <strong>R. Gaspar-Marco</strong>, N. Tsai, F. Gómez Mármol, J. A. Ruipérez-Valiente. <cite>Expert Systems with Applications</cite>, 2024.</p>
+        </li>
+        <li>
+          <p class="pub-title"><a href="https://doi.org/10.1111/exsy.13764">Improving Teacher Training Through Emotion Recognition and Data Fusion</a></p>
+          <p class="pub-meta">M. Albaladejo-González, <strong>R. Gaspar-Marco</strong>, F. Gómez Mármol, J. Reich, J. A. Ruipérez-Valiente. <cite>Expert Systems</cite>, 2024.</p>
+        </li>
+        <li>
+          <p class="pub-title"><a href="https://doi.org/10.1016/j.dib.2023.109511">Annotated Flickr dataset for identification of professional photographers</a></p>
+          <p class="pub-meta"><strong>R. Gaspar Marco</strong>, S. Strukova, F. Gómez Mármol, J. A. Ruipérez-Valiente. <cite>Data in Brief</cite>, 2023.</p>
+        </li>
+        <li>
+          <p class="pub-title"><a href="https://portalinvestigacion.um.es/documentos/64c945f4dee4623788f01d43" lang="es">Agentes de aprendizaje por refuerzo en Cyber Ranges para la formación realista en ciberseguridad</a></p>
+          <p class="pub-meta">(Reinforcement learning agents in cyber ranges for realistic cybersecurity training.) <strong>R. Gaspar Marco</strong>, M. Albaladejo González, P. Nespoli, J. A. Ruipérez Valiente. <cite lang="es">Jornadas Nacionales de Investigación en Ciberseguridad</cite>, 2023.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="education">
+      <h2 id="education">Education</h2>
+      <article>
+        <div class="entry-head">
+          <h3>Computer Engineering and Mathematics</h3>
+          <p class="dates">2017 – 2023</p>
+        </div>
+        <p class="org">Universidad de Murcia</p>
+        <p>Two degrees, with a specialization in Artificial Intelligence. Theses on machine learning with Flickr data (9.9/10) and reinforcement learning for penetration testing (9.8/10).</p>
+      </article>
+    </section>
+
+    <section aria-labelledby="skills">
+      <h2 id="skills">Skills</h2>
+      <dl>
+        <div><dt>Programming</dt><dd>Python, C++, SQL, Bash</dd></div>
+        <div><dt>Machine learning</dt><dd>PyTorch, Hugging Face, vLLM, llama.cpp, NVIDIA NeMo</dd></div>
+        <div><dt>Infrastructure</dt><dd>Docker, Slurm, Amazon Web Services</dd></div>
+        <div><dt>Languages</dt><dd>Spanish (native), English (fluent)</dd></div>
+      </dl>
+    </section>
+  </main>
 </body>
 </html>
